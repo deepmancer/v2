@@ -1,0 +1,1 @@
+{"schemaVersion": 2, "mediaType": "application/vnd.docker.distribution.manifest.v2+json", "config": {"mediaType": "application/vnd.docker.container.image.v1+json", "digest": "", "size": 0}, "layers": [{"mediaType": "application/vnd.ollama.image.tensor", "digest": "sha256:19df6de8284406e7294090cfa336840259f1609b2f4204ee97a2233dec40ec19", "size": 860416}]}
